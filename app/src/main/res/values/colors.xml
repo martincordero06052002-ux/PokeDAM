@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FF5252</color>
+    <color name="purple_500">#D32F2F</color> <color name="purple_700">#C62828</color>
+    <color name="teal_200">#448AFF</color>    <color name="teal_700">#2979FF</color>
+    <color name="black">#212121</color>
+    <color name="white">#FFFFFF</color>
+    <color name="background_gray">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_secondary">#757575</color>
+</resources>
